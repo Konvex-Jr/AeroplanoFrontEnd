@@ -1,7 +1,7 @@
+import { GoogleAnalytics } from "@next/third-parties/google"
 import localFont from "next/font/local"
 import type { Metadata } from "next";
 import "./globals.css";
-
 
 const NeoSansPro = localFont({
   src: [
@@ -48,12 +48,13 @@ export default function RootLayout({ children }: LayoutProps<"/"> ) {
         {/* Link para pular direto ao conteúdo (navegação por teclado / leitores de tela) */}
         <a
           href="#conteudo"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-[#244654] focus:shadow-lg"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-100 focus:rounded focus:bg-white focus:px-4 focus:py-2 focus:text-background-footer focus:shadow-lg"
         >
           Pular para o conteúdo
         </a>
         {children}
       </body>
+      <GoogleAnalytics gaId="G-XC7ZQSD88V" />
     </html>
   );
 }
