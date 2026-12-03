@@ -186,4 +186,25 @@ export const portfolioProjects: PortfolioProject[] = [
       "/portfolio/Tesoura_Jacto/Tesoura_Jacto_texto.png",
     ],
   },
+
+  {
+    id: 19,
+    thumbnail: "/portfolio/Firebee/detector_de_fumaca_slide_1.png",
+    images: [
+      "/portfolio/Firebee/detector_de_fumaca_texto_descritivo.png",
+      "/portfolio/Firebee/detector_de_fumaca_slide_2.png",
+      "/portfolio/Firebee/detector_de_fumaca_slide_3.png",
+    ],
+  },
+
+  {
+    id: 20,
+    thumbnail: "/portfolio/Laepi/safeear_slide_1.png",
+    images: [
+      "/portfolio/Laepi/safeear_slide_2_texto_descritivo.png",
+      "/portfolio/Laepi/safeear_slide_3.png",
+      "/portfolio/Laepi/safeear_slide_4.png",
+      "/portfolio/Laepi/safeear_slide_5.png"
+    ],
+  }
 ];
